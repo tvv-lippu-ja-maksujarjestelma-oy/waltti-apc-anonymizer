@@ -48,7 +48,7 @@
     "jest": "^30.5.2",
     "jest-util": "^30.5.1",
     "prettier": "^3.9.10",
-    "quicktype": "^24.0.2",
+    "quicktype": "^27.0.0",
     "ts-jest": "^29.4.15",
     "typescript": "^5.9.2",
     "typescript-eslint": "^8.72.1"
